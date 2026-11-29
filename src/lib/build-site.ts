@@ -102,6 +102,17 @@ function benefitsHelp() {
   });
 }
 
+/** The "Get your organization listed" form link (site/listing-form.json); empty hides the box on the site. */
+function listingForm(): string {
+  const url = (JSON.parse(readFileSync(join(root, "site/listing-form.json"), "utf-8")).url ?? "").trim();
+  if (!url) return "";
+  if (!/^https:\/\/(docs\.google\.com\/forms\/|forms\.gle\/|tally\.so\/)/.test(url)) {
+    console.warn(`site/listing-form.json: ignored "${url}" (expected a Google Forms or Tally link)`);
+    return "";
+  }
+  return url;
+}
+
 // JSON is safe inside <script type="application/json"> once "<" is escaped
 const inline = (json: string) => json.replace(/</g, "\\u003c");
 
@@ -140,7 +151,8 @@ const html = readFileSync(join(root, "site/template.html"), "utf-8")
   .replace("__BASEMAP_JSON__", () => inline(basemap))
   .replace('/*__DATA_DATE__*/""', JSON.stringify(dataDateLabel))
   .replace("/*__ABOUT__*/null", () => inline(JSON.stringify(aboutSection())))
-  .replace("/*__BENEFITS__*/[]", () => inline(JSON.stringify(benefitsHelp())));
+  .replace("/*__BENEFITS__*/[]", () => inline(JSON.stringify(benefitsHelp())))
+  .replace('/*__LISTING_FORM__*/""', () => inline(JSON.stringify(listingForm())));
 
 const leftover = html.match(/__[A-Z_]+__/);
 if (leftover) throw new Error(`Unfilled placeholder in site/template.html: ${leftover[0]}`);
