@@ -109,6 +109,8 @@ const OVERRIDES: Record<string, string> = {
   "PAUL J COOPER CTR F/ HS SPT": "Paul J. Cooper Center for Human Services",
   "PAUL J. COOPER CTR FOR HUMAN SVCS": "Paul J. Cooper Center for Human Services",
   "UCP & HANDI PERS UTICA SPV": "United Cerebral Palsy and Handicapped Persons Association of the Utica Area",
+  "UCP HANDI CHILD ASSOC SYR SPV": "United Cerebral Palsy and Handicapped Children's Association of Syracuse",
+  "UCP HANDI CHILDREN ASSOC DAY": "United Cerebral Palsy and Handicapped Children's Association of Syracuse",
   "LORD OF LIFE ADULT/CHI DAY": "Lord of Life Adult and Children's Day Program",
   "GROTON COMM HLTH CARE CTR SPV": "Groton Community Health Care Center",
   "SCHOOL FOR LANG/COMM DEV DAY/CH": "School for Language and Communication Development",
