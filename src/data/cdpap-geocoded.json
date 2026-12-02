@@ -742,7 +742,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Allegany, Broome, Cattaraugus, Cayuga, Chatauqua, Chemung, Chenango, Cortland, Erie, Genesee, Herkimer, Jefferson, Lewis, Livingston, Madison, Monroe, Niagara, Oneida, Onondaga, Ontario, Orleans, Oswego, Schuyler, Seneca, St Lawrence, Steuben, Tioga, Tompkins, Wayne, Wyoming, Yates. Languages: African, Albanian, Amharic, Arabic, Armenian, Bengali, Burmese, Chinese, Croatian, Dari, Dutch, Edo/Bini, English, Estonian, Ethiopian, Farsi, Filipino, French, German, Gujarati, Hakka, Hindi, Italian, Jamaican, Kinyarwanda, Nepali, Pashto, Persian, Polish, Punjabi, Russian, Somali, Spanish, Swahili, Turkish, Ukranian, Urdu, Vietnamese, Yugoslavian. Focus: Physically Disabled, Aging, Developmentally Disabled.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Allegany, Broome, Cattaraugus, Cayuga, Chatauqua, Chemung, Chenango, Cortland, Erie, Genesee, Herkimer, Jefferson, Lewis, Livingston, Madison, Monroe, Niagara, Oneida, Onondaga, Ontario, Orleans, Oswego, Schuyler, Seneca, St Lawrence, Steuben, Tioga, Tompkins, Wayne, Wyoming, Yates. Languages: In house: English, Nepali and Spanish. Focus: Physically Disabled, Aging, Developmentally Disabled.",
     "address": "710 Latta Rd, Rochester, NY 14612",
     "region": "Region 1",
     "county": "Monroe",
@@ -787,8 +787,8 @@
     "services": [
       "CDPAP Facilitator"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: all of New York State. Languages: English and Spanish via in-house staff. 240+ languages via LanguageLine. Focus: Rural and remote areas, limited English proficiency.",
-    "address": "274 N Goodman St, Fourth Floor, Rochester, NY 14607",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: all of New York State. Languages: In house: English, Spanish and Bengali. Focus: Spanish- and Bengali-speaking families; rural and remote areas; limited English proficiency. Hands-on help registering with PPL, plus ongoing PPL@Home, Time4Care and EVV support from a dedicated team you can call, text or email.",
+    "address": "274 N Goodman St, Suite A403, Rochester, NY 14607",
     "region": "Region 1",
     "county": "Monroe",
     "serves": [
@@ -803,8 +803,8 @@
       "Region 2",
       "Region 3"
     ],
-    "phone": "(585) 326-2880",
-    "website": "https://www.burdhomehealth.com/",
+    "phone": "(585) 209-3023",
+    "website": "https://www.burdhomehealth.com/newyork",
     "lat": 43.158414674985,
     "lng": -77.585446808604
   },
@@ -815,7 +815,7 @@
     "services": [
       "CDPAP Facilitator"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: all of New York State. Languages: English and Spanish via in-house staff. 240+ languages via LanguageLine. Focus: Rural and remote areas, limited English proficiency.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: all of New York State. Languages: In house: English, Spanish and Bengali. Focus: Spanish- and Bengali-speaking families; rural and remote areas; limited English proficiency. Hands-on help registering with PPL, plus ongoing PPL@Home, Time4Care and EVV support from a dedicated team you can call, text or email.",
     "address": "763 Main St, Buffalo, NY 14203",
     "region": "Region 1",
     "county": "Erie",
@@ -831,8 +831,8 @@
       "Region 2",
       "Region 3"
     ],
-    "phone": "(585) 326-2880",
-    "website": "https://www.burdhomehealth.com/",
+    "phone": "(585) 209-3023",
+    "website": "https://www.burdhomehealth.com/newyork",
     "lat": 42.894676374552,
     "lng": -78.871357461855
   },
@@ -843,7 +843,7 @@
     "services": [
       "CDPAP Facilitator"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: all of New York State. Languages: English and Spanish via in-house staff. 240+ languages via LanguageLine. Focus: Rural and remote areas, limited English proficiency.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: all of New York State. Languages: In house: English, Spanish and Bengali. Focus: Spanish- and Bengali-speaking families; rural and remote areas; limited English proficiency. Hands-on help registering with PPL, plus ongoing PPL@Home, Time4Care and EVV support from a dedicated team you can call, text or email.",
     "address": "351 S Warren St Suite 226, Syracuse, NY 13202",
     "region": "Region 2",
     "county": "Onondaga",
@@ -859,8 +859,8 @@
       "Region 1",
       "Region 3"
     ],
-    "phone": "(585) 326-2880",
-    "website": "https://www.burdhomehealth.com/",
+    "phone": "(585) 209-3023",
+    "website": "https://www.burdhomehealth.com/newyork",
     "lat": 43.047831341524,
     "lng": -76.150702009182
   },
@@ -1393,7 +1393,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Albany, Allegany, Bronx, Broome, Chautauqua, Chemung, Chenango, Columbia, Dutchess, Erie, Franklin, Kings, Monroe, Montgomery, Nassau, New York, Oneida, Onondaga, Orange, Oswego, Putnam, Queens, Rensselaer, Richmond, Rockland, Saratoga, Schenectady, Steuben, Suffolk, Sullivan, Ulster, Westchester. Languages: Arabic, Chinese, Farsi, French, German, Haitian Creole, Hebrew, Hindi, Italian, Korean, Russian, Polish, Spanish, Ukrainian, Uzbek, Yiddish, and live translation in over 200 languages through Language Line. Focus: Diverse cultural backgrounds, religious considerations, intellectual and physical disabilities, hearing impairments, translation services, cultural sensitivity, health equity education.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Albany, Allegany, Bronx, Broome, Chautauqua, Chemung, Chenango, Columbia, Dutchess, Erie, Franklin, Kings, Monroe, Montgomery, Nassau, New York, Oneida, Onondaga, Orange, Oswego, Putnam, Queens, Rensselaer, Richmond, Rockland, Saratoga, Schenectady, Steuben, Suffolk, Sullivan, Ulster, Westchester. Languages: In house: Arabic, Chinese, Farsi, French, German, Haitian Creole, Hebrew, Hindi, Italian, Korean, Russian, Polish, Spanish, Ukrainian, Uzbek and Yiddish. Focus: Diverse cultural backgrounds, religious considerations, intellectual and physical disabilities, hearing impairments, translation services, cultural sensitivity, health equity education.",
     "address": "69-12 Austin Street, 2nd Floor, Forest Hills NY 11375",
     "region": "Queens",
     "county": "Queens",
@@ -1436,7 +1436,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Albany, Bronx, Columbia, Dutchess, Fulton, Greene, Kings, Montgomery, Nassau, New York, Orange, Putnam, Queens, Rensselaer, Richmond, Rockland, Saratoga, Schenectady, Schoharie, Suffolk, Sullivan, Ulster, Warren, Washington, Wayne, Westchester. Fully equipped and authorized to operate statewide, enabling expansion of services as needed.. Languages: English, Cantonese, Mandarin, Spanish, French, Creole, Russian, Ukrainian, Farsi, Uzbek, Tajik, Hebrew, and Yiddish. Focus: Alzheimer's care, aging, behavioral and mental health support, children, cultural sensitivity, dementia care, dietary considerations, disabilities, family support, Jewish, Christian, Hindu, Muslim, mobility assistance, pediatric care, religious accommodations, support for individuals with traumatic brain injuries (TBI), trauma-informed care.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Albany, Bronx, Columbia, Dutchess, Fulton, Greene, Kings, Montgomery, Nassau, New York, Orange, Putnam, Queens, Rensselaer, Richmond, Rockland, Saratoga, Schenectady, Schoharie, Suffolk, Sullivan, Ulster, Warren, Washington, Wayne, Westchester. Fully equipped and authorized to operate statewide, enabling expansion of services as needed.. Languages: In house: English, Spanish, Russian, Ukrainian, Uzbek, Hebrew and Yiddish. Focus: Alzheimer's care, aging, behavioral and mental health support, children, cultural sensitivity, dementia care, dietary considerations, disabilities, family support, Jewish, Christian, Hindu, Muslim, mobility assistance, pediatric care, religious accommodations, support for individuals with traumatic brain injuries (TBI), trauma-informed care.",
     "address": "868 McDonald Avenue, Brooklyn NY 11218",
     "region": "Brooklyn",
     "county": "Kings",
@@ -1920,7 +1920,7 @@
     "services": [
       "CDPAP Facilitator"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: all of New York State. Languages: Spanish, Polish, Ukrainian, Russian, Bengali, Urdu. Focus: Polish, Russian, Ukrainian, Uzbek communities, and elderly.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: all of New York State. Languages: In house: Polish, Ukrainian, Russian, Urdu, Spanish, Italian and Uzbek. Focus: Education and guidance for Consumers and PAs on program updates, EVV compliance and payroll; multilingual support for diverse communities.",
     "address": "1585 W 11th St, Brooklyn, NY 11204",
     "region": "Brooklyn",
     "county": "Kings",
