@@ -9554,6 +9554,22 @@
     "services": [
       "OPWDD Community Support Site"
     ],
+    "detail": "Medicaid ID 02247327",
+    "address": "221 N Sunrise Sunrise Rd, Manorville, NY, 11949",
+    "region": "Suffolk",
+    "county": "Suffolk",
+    "phone": "(631) 878-8900",
+    "lat": 40.8473,
+    "lng": -72.79751,
+    "listedName": "INDEPENDENT GR HM LIVING SPV",
+    "website": "http://www.ighl.org"
+  },
+  {
+    "source": "medicaid",
+    "name": "Independent Group Home Living Program",
+    "services": [
+      "OPWDD Community Support Site"
+    ],
     "detail": "Medicaid ID 02699223",
     "address": "221 N Sunrise Service Rd, Manorville, NY, 11949",
     "region": "Suffolk",
@@ -19227,21 +19243,6 @@
     "lat": 40.85261,
     "lng": -73.27559,
     "listedName": "UCP GREATER SUFFOLK INDIAN HE"
-  },
-  {
-    "source": "medicaid",
-    "name": "United Cerebral Palsy and Handicapped Children's Association of Syracuse",
-    "services": [
-      "OPWDD Community Support Site"
-    ],
-    "detail": "Medicaid ID 02252624",
-    "address": "1603 Court St, Syracuse, NY, 13208",
-    "region": "Region 2",
-    "county": "Onondaga",
-    "phone": "(315) 455-7591",
-    "lat": 43.07913,
-    "lng": -76.14518,
-    "listedName": "UCP HANDI CHILD ASSOC SYR SPV"
   },
   {
     "source": "medicaid",

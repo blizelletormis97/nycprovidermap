@@ -169,34 +169,6 @@
   },
   {
     "source": "cdpap",
-    "name": "Above & Beyond Consumer Services",
-    "listedName": "Above & Beyond Consumer Services, Inc.",
-    "services": [
-      "CDPAP Facilitator (Developmental Disabilities Focus)"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: all of New York State. Languages: English, Spanish, French Creole, and Hindi (in-house staff). 250+ languages supported via Language Line. Focus: Individuals with special needs (developmental disorders), medically fragile individuals, geriatric individuals, pediatric individuals, individuals with physical disabilities.",
-    "address": "93 East Main Street, Smithtown, NY 11787",
-    "region": "Suffolk",
-    "county": "Suffolk",
-    "serves": [
-      "Suffolk",
-      "Manhattan",
-      "Brooklyn",
-      "Bronx",
-      "Queens",
-      "Staten Island",
-      "Nassau",
-      "Region 1",
-      "Region 2",
-      "Region 3"
-    ],
-    "phone": "(888) 401-4539",
-    "website": "https://aboveandbeyondconsumerservices.com",
-    "lat": 40.855622223887,
-    "lng": -73.192242513588
-  },
-  {
-    "source": "cdpap",
     "name": "Access: Supports for Living",
     "listedName": "Access: Supports for Living",
     "services": [
@@ -513,116 +485,12 @@
   },
   {
     "source": "cdpap",
-    "name": "Advanced Care Resources, Inc. (ACR-NY)",
-    "listedName": "Advanced Care Resources, Inc. (ACR-NY)",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Albany, Bronx, Columbia, Dutchess, Kings, Greene, Nassau, New York, Orange, Putnam, Queens, Rensselaer, Richmond, Rockland, Schenectady, Staten Island, Suffolk, Ulster, Westchester. Languages: English, Spanish, large print, TTS, Language Line. Focus: Children, adults, and seniors who are frail, aging, or disabled, including dementia, Alzheimer's and behavioral health.",
-    "address": "27 Main Street, Yonkers, NY 10701",
-    "region": "Region 3",
-    "county": "Westchester",
-    "serves": [
-      "Region 3",
-      "Bronx",
-      "Brooklyn",
-      "Nassau",
-      "Manhattan",
-      "Queens",
-      "Staten Island",
-      "Suffolk"
-    ],
-    "phone": "(855) 221-4647",
-    "website": "https://acr-ny.com",
-    "lat": 40.934411688287,
-    "lng": -73.899500494967
-  },
-  {
-    "source": "cdpap",
-    "name": "Advanced Care Resources, Inc. (ACR-NY)",
-    "listedName": "Advanced Care Resources, Inc. (ACR-NY)",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Albany, Bronx, Columbia, Dutchess, Kings, Greene, Nassau, New York, Orange, Putnam, Queens, Rensselaer, Richmond, Rockland, Schenectady, Staten Island, Suffolk, Ulster, Westchester. Languages: English, Spanish, large print, TTS, Language Line. Focus: Children, adults, and seniors who are frail, aging, or disabled, including dementia, Alzheimer's and behavioral health.",
-    "address": "695 Dutchess Turnpike, Poughkeepsie, NY 12603",
-    "region": "Region 3",
-    "county": "Dutchess",
-    "serves": [
-      "Region 3",
-      "Bronx",
-      "Brooklyn",
-      "Nassau",
-      "Manhattan",
-      "Queens",
-      "Staten Island",
-      "Suffolk"
-    ],
-    "phone": "(855) 221-4647",
-    "website": "https://acr-ny.com",
-    "lat": 41.698358034023,
-    "lng": -73.882763119487
-  },
-  {
-    "source": "cdpap",
-    "name": "Advanced Care Resources, Inc. (ACR-NY)",
-    "listedName": "Advanced Care Resources, Inc. (ACR-NY)",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Albany, Bronx, Columbia, Dutchess, Kings, Greene, Nassau, New York, Orange, Putnam, Queens, Rensselaer, Richmond, Rockland, Schenectady, Staten Island, Suffolk, Ulster, Westchester. Languages: English, Spanish, large print, TTS, Language Line. Focus: Children, adults, and seniors who are frail, aging, or disabled, including dementia, Alzheimer's and behavioral health.",
-    "address": "105 Court Street, 6th Fl, Brooklyn, NY 11201",
-    "region": "Brooklyn",
-    "county": "Kings",
-    "serves": [
-      "Brooklyn",
-      "Region 3",
-      "Bronx",
-      "Nassau",
-      "Manhattan",
-      "Queens",
-      "Staten Island",
-      "Suffolk"
-    ],
-    "phone": "(855) 221-4647",
-    "website": "https://acr-ny.com",
-    "lat": 40.690799513884,
-    "lng": -73.991754478798
-  },
-  {
-    "source": "cdpap",
-    "name": "Advanced Care Resources, Inc. (ACR-NY)",
-    "listedName": "Advanced Care Resources, Inc. (ACR-NY)",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Albany, Bronx, Columbia, Dutchess, Kings, Greene, Nassau, New York, Orange, Putnam, Queens, Rensselaer, Richmond, Rockland, Schenectady, Staten Island, Suffolk, Ulster, Westchester. Languages: English, Spanish, large print, TTS, Language Line. Focus: Children, adults, and seniors who are frail, aging, or disabled, including dementia, Alzheimer's and behavioral health.",
-    "address": "2488 Grand Concourse, Bronx, NY 10458",
-    "region": "Bronx",
-    "county": "Bronx",
-    "serves": [
-      "Bronx",
-      "Region 3",
-      "Brooklyn",
-      "Nassau",
-      "Manhattan",
-      "Queens",
-      "Staten Island",
-      "Suffolk"
-    ],
-    "phone": "(855) 221-4647",
-    "website": "https://acr-ny.com",
-    "lat": 40.862135918658,
-    "lng": -73.897024341252
-  },
-  {
-    "source": "cdpap",
     "name": "AIM Independent Living Center",
     "listedName": "AIM Independent Living Center",
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homeless, minority.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homelessness, minority.",
     "address": "271 East First Street Corning, NY 14830",
     "region": "Region 1",
     "county": "Steuben",
@@ -642,7 +510,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homeless, minority.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homelessness, minority.",
     "address": "271 East First Street, Corning, NY 14830",
     "region": "Region 1",
     "county": "Steuben",
@@ -662,7 +530,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homeless, minority.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homelessness, minority.",
     "address": "250 West Church Street, Elmira, NY 14905",
     "region": "Region 1",
     "county": "Chemung",
@@ -682,7 +550,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homeless, minority.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homelessness, minority.",
     "address": "323 Owego Street, Montour Falls, NY 14865",
     "region": "Region 1",
     "county": "Schuyler",
@@ -702,7 +570,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homeless, minority.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homelessness, minority.",
     "address": "74 Sawyer Street, Hornell, NY 14843",
     "region": "Region 1",
     "county": "Steuben",
@@ -722,7 +590,7 @@
     "services": [
       "CDPAP Facilitator (Developmental Disabilities Focus)"
     ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homeless, minority.",
+    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: Chemung, Schuyler, Steuben, Seneca, Allegany, Tioga, Tompkins, Cortland, Livingston, Monroe, Niagara, Broome, Chenango, Ontario, Wayne, Wyoming, Cattaraugas, Chattaqua, Cortland, Erie, Seneca, Yates. Languages: English, Spanish, ASL. Focus: Children, senior, frail elderly, aging, disabilities, homelessness, minority.",
     "address": "84 Schuyler Street, Belmont, NY 14813",
     "region": "Region 1",
     "county": "Allegany",
@@ -950,31 +818,6 @@
   },
   {
     "source": "cdpap",
-    "name": "CDPAP At Home",
-    "listedName": "CDPAP At Home LLC",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: Kings, New York, Queens, Bronx, Richmond, Nassau, Suffolk, Westchester, Rockland, Putnam, Orange. Languages: English, Spanish, Russian, Creole. Focus: Provides services to individuals of all ages and disabilities, including children, adults, and seniors, focusing on meeting the needs of diverse cultural and religious backgrounds, ensuring culturally and language-sensitive care that respects everyone’s preferences.",
-    "address": "1985 Marcus Ave, Suite 202, Lake Success NY 11042",
-    "region": "Nassau",
-    "county": "Nassau",
-    "serves": [
-      "Nassau",
-      "Brooklyn",
-      "Manhattan",
-      "Queens",
-      "Bronx",
-      "Staten Island",
-      "Suffolk",
-      "Region 3"
-    ],
-    "phone": "(718) 717-1380",
-    "lat": 40.757752163759,
-    "lng": -73.694119478905
-  },
-  {
-    "source": "cdpap",
     "name": "Center for Disability Rights",
     "listedName": "Center for Disability Rights",
     "services": [
@@ -1084,90 +927,6 @@
     "website": "https://cdrnys.org/",
     "lat": 42.70013775951,
     "lng": -73.819052144845
-  },
-  {
-    "source": "cdpap",
-    "name": "Committed Home Care",
-    "listedName": "Committed Home Care, Inc.",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Head office. Counties served: all of New York State. Languages: English, Spanish, Hebrew, Yiddish, Bengali, Hindi, Urdu, Creole, Russian. Focus: Bengali, Jewish, Spanish, pediatric consumers.",
-    "address": "222 NY-59, Suite 302, Suffern, NY 10901",
-    "region": "Region 3",
-    "county": "Rockland",
-    "serves": [
-      "Region 3",
-      "Manhattan",
-      "Brooklyn",
-      "Bronx",
-      "Queens",
-      "Staten Island",
-      "Nassau",
-      "Suffolk",
-      "Region 1",
-      "Region 2"
-    ],
-    "phone": "(718) 431-2816",
-    "website": "http://www.committedhc.com",
-    "lat": 41.112544999112,
-    "lng": -74.137186989129
-  },
-  {
-    "source": "cdpap",
-    "name": "Committed Home Care",
-    "listedName": "Committed Home Care, Inc.",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: all of New York State. Languages: English, Spanish, Hebrew, Yiddish, Bengali, Hindi, Urdu, Creole, Russian. Focus: Bengali, Jewish, Spanish, pediatric consumers.",
-    "address": "37-05 74th Street, 2nd Floor, Queens, NY, 11372",
-    "region": "Queens",
-    "county": "Queens",
-    "serves": [
-      "Queens",
-      "Manhattan",
-      "Brooklyn",
-      "Bronx",
-      "Staten Island",
-      "Nassau",
-      "Suffolk",
-      "Region 1",
-      "Region 2",
-      "Region 3"
-    ],
-    "phone": "(718) 431-2816",
-    "website": "http://www.committedhc.com",
-    "lat": 40.748810902827,
-    "lng": -73.891739505624
-  },
-  {
-    "source": "cdpap",
-    "name": "Committed Home Care",
-    "listedName": "Committed Home Care, Inc.",
-    "services": [
-      "CDPAP Facilitator"
-    ],
-    "detail": "Authorized PPL facilitator for CDPAP (consumer directed personal assistance): helps you enroll, and with PPL payroll and timekeeping. Counties served: all of New York State. Languages: English, Spanish, Hebrew, Yiddish, Bengali, Hindi, Urdu, Creole, Russian. Focus: Bengali, Jewish, Spanish, pediatric consumers.",
-    "address": "534 Delaware Avenue Suite 436 Buffalo, NY 14202",
-    "region": "Region 1",
-    "county": "Erie",
-    "serves": [
-      "Region 1",
-      "Manhattan",
-      "Brooklyn",
-      "Bronx",
-      "Queens",
-      "Staten Island",
-      "Nassau",
-      "Suffolk",
-      "Region 2",
-      "Region 3"
-    ],
-    "phone": "(718) 431-2816",
-    "website": "http://www.committedhc.com",
-    "lat": 42.898774135723,
-    "lng": -78.874217748741
   },
   {
     "source": "cdpap",
