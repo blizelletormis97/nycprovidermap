@@ -160,10 +160,6 @@ if (leftover) throw new Error(`Unfilled placeholder in site/template.html: ${lef
 writeFileSync(join(outDir, "index.html"), html);
 writeFileSync(join(outDir, ".nojekyll"), "");
 
-// Feelings Garden moved to its own repository (blizelletormis97/feelings-garden); /feelings-garden/ keeps a page that
-// forwards old links and a service worker that retires the old offline copy
-cpSync(join(root, "site/feelings-garden"), join(outDir, "feelings-garden"), { recursive: true });
-
 // Blizelle Tormis's portfolio page (the projects behind this site), at /blizelle-tormis/
 cpSync(join(root, "site/blizelle-tormis"), join(outDir, "blizelle-tormis"), { recursive: true });
 
