@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>IDD Medicaid Provider Finder</title>
-<meta name="description" content="Map of intellectual and developmental disability providers that accept Medicaid in New York City and Long Island (Nassau and Suffolk).">
+<meta name="description" content="Free map of about 2,500 intellectual and developmental disability (IDD) providers that accept Medicaid across New York State, updated weekly from official state lists. Created by Blizelle Tormis.">
+<meta name="author" content="Blizelle Tormis">
+<link rel="canonical" href="https://iddproviderfinderny.org/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"IDD Medicaid Provider Finder","url":"https://iddproviderfinderny.org/","description":"Free map of intellectual and developmental disability providers that accept Medicaid across New York State.","creator":{"@type":"Person","name":"Blizelle Tormis","url":"https://iddproviderfinderny.org/blizelle-tormis/"}}</script>
 <meta name="theme-color" content="#fdf8ff">
 <script>
   // Apply a saved light/dark choice before the page draws. With no saved choice the page follows the device.
@@ -279,6 +282,9 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
   text-decoration: none; border-radius: 999px; padding: 9px 16px; font-size: 14px; }
 .btn-listed:hover { filter: brightness(1.06); }
 .btn-listed .icon { width: 17px; height: 17px; }
+.credit { margin: 0; font-size: 13px; color: var(--muted); text-align: center; }
+.credit a { color: var(--accent); font-weight: 800; text-decoration: none; }
+.credit a:hover { text-decoration: underline; }
 .note { font-size: 13px; line-height: 1.55; margin: 0; background: var(--lemon); border-radius: 16px; padding: 12px 14px; }
 .note b { font-weight: 800; }
 
@@ -445,6 +451,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
       NYS Department of Health list of special needs home health agencies,
       refreshed <span id="dataDate"></span>. Please check with each provider to confirm Medicaid acceptance and openings before referring.
     </p>
+    <p class="credit">Created by <a href="blizelle-tormis/">Blizelle Tormis</a></p>
   </aside>
   <div class="mapwrap"><div id="map" role="region" aria-label="Map of provider locations"></div></div>
 </div>

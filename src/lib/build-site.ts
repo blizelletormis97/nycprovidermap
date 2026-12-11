@@ -164,5 +164,19 @@ writeFileSync(join(outDir, ".nojekyll"), "");
 // forwards old links and a service worker that retires the old offline copy
 cpSync(join(root, "site/feelings-garden"), join(outDir, "feelings-garden"), { recursive: true });
 
+// Blizelle Tormis's portfolio page (the projects behind this site), at /blizelle-tormis/
+cpSync(join(root, "site/blizelle-tormis"), join(outDir, "blizelle-tormis"), { recursive: true });
+
+// Help search engines find the pages: a sitemap, and robots.txt pointing to it
+const SITE = "https://iddproviderfinderny.org";
+const today = new Date().toISOString().slice(0, 10);
+writeFileSync(join(outDir, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>${SITE}/blizelle-tormis/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
+`);
+writeFileSync(join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
 const providers = locations.reduce((n, l) => n + l.p.length, 0);
 console.log(`Built site-dist/index.html: ${locations.length} locations, ${providers} providers, data as of ${dataDateLabel} (${Math.round(html.length / 1024)} KB)`);
