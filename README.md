@@ -94,12 +94,6 @@ Its text lives in `site/about.json`: fill in each person's `name` (and optional 
 an optional `intro` and `signoff`, then set `"show": true`. Until then the button stays hidden, so placeholder text
 never appears on the public site. Visitors can also link straight to it with `#about` at the end of the site address.
 
-## Feelings Garden
-
-Feelings Garden (a daily feelings check-in app) now lives in its own repository, **blizelletormis97/feelings-garden**,
-at **https://blizelletormis97.github.io/feelings-garden/**. `site/feelings-garden/` keeps a page at the old
-`/feelings-garden/` address that forwards there, and a service worker that retires old offline copies.
-
 ## What counts as "IDD provider that accepts Medicaid"
 
 Only these three sources are shown. Each one is IDD-specific and tied to Medicaid:
