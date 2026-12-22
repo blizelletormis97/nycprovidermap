@@ -118,16 +118,16 @@
     "services": [
       "Special Needs Home Health"
     ],
-    "detail": "Certified home health agency approved by NYS DOH to serve: Office for People with Developmental Disabilities. Medicaid-enrolled as WILLCARE (ID 02996505).",
-    "address": "700 Corporate Boulevard, Newburgh, NY, 12550",
-    "region": "Region 3",
-    "county": "Orange",
+    "detail": "Certified home health agency approved by NYS DOH to serve: Office for People with Developmental Disabilities. Medicaid-enrolled as WILLCARE (ID 01186314).",
+    "address": "105 Earhart Dr., STE 100, Amherst, NY, 14221",
+    "region": "Region 1",
+    "county": "Erie",
     "serves": [
       "Region 3"
     ],
-    "phone": "(845) 561-3655",
+    "phone": "(716) 856-7500",
     "website": "https://profiles.health.ny.gov/home_care/view/14051",
-    "lat": 41.510201,
-    "lng": -74.086716
+    "lat": 42.95321,
+    "lng": -78.71625
   }
 ]
